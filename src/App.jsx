@@ -188,7 +188,7 @@ export default function App() {
     setChatReply("");
 
     try {
-      const res = await fetch("http://localhost:5000/api/chat", {
+      const res = await fetch("https://resume-analyzer-backend-vhxp.onrender.com/api/chat", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
